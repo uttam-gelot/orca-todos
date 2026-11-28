@@ -45,7 +45,7 @@
     }
   ],
   "engines": {
-    "orca": ">=1.4.248"
+    "orca": ">=1.4.274"
   },
   "pluginApi": 1,
   "main": "dist/worker.js",
@@ -54,7 +54,11 @@
       {
         "id": "todos",
         "title": "ToDos",
-        "icon": "check",
+        "icon": {
+          "path": "M22 12a10 10 0 1 1-20 0a10 10 0 1 1 20 0zM7.5 12l3 3l6-6",
+          "viewBox": "0 0 24 24",
+          "mode": "stroke"
+        },
         "entry": "panel.html"
       }
     ],

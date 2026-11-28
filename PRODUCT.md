@@ -32,7 +32,7 @@ local: no accounts and no sync service.
     "Open ToDos board". The main workspace: list and board views, full details.
   - **Right sidebar panel (~300–400px):** a compact quick view for capturing and checking todos.
 - Used beside terminals, diffs and agent panes; light and dark themes follow Orca.
-- Orca 1.4.246+ (latest published at time of writing).
+- Orca 1.4.274+ (the panel icon is SVG path data, which older Orca refuses).
 
 ## Capabilities and Constraints
 

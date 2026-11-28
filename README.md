@@ -11,7 +11,7 @@ compact list in the sidebar. No account, no sync service, no network.
 
 [![CI](https://github.com/uttam-gelot/orca-todos/actions/workflows/ci.yml/badge.svg)](https://github.com/uttam-gelot/orca-todos/actions/workflows/ci.yml)
 [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
-[![Orca](https://img.shields.io/badge/Orca-%3E%3D1.4.248-111)](https://github.com/stablyai/orca)
+[![Orca](https://img.shields.io/badge/Orca-%3E%3D1.4.274-111)](https://github.com/stablyai/orca)
 [![Bun](https://img.shields.io/badge/Bun-1.4-black?logo=bun)](https://bun.sh)
 [![TypeScript](https://img.shields.io/badge/TypeScript-strict-3178c6?logo=typescript&logoColor=white)](https://www.typescriptlang.org/)
 
@@ -98,7 +98,7 @@ Orca draws these screenshots. To take them again, run `bun run shots` (see [Scre
 
 ## Requirements
 
-- Orca 1.4.248 or later.
+- Orca 1.4.274 or later.
 - [Bun](https://bun.sh) 1.4 or later, only if you change the code.
 
 ## Install in Orca
